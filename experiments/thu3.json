@@ -1,0 +1,1 @@
+{"note": "Từ thu2 chỉ bật lật ngang fliplr 0.5 để đo riêng tác động của lật ngang (đường phố gần đối xứng trái phải).", "real": 1, "synth": {"count": 100}, "augment": {"fliplr": 0.5}, "offline": {}, "iterations": 400, "imgsz": 480, "freeze": 10}

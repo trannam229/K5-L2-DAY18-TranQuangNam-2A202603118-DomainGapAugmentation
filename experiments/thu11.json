@@ -1,0 +1,1 @@
+{"note": "Kết hợp hai lượt tốt nhất: augmentation đơn giản của thu6 cộng mosaic của thu7, kỳ vọng vượt 57.", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "imgsz": 480, "freeze": 10, "iterations": 400, "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "scale": 0.5, "translate": 0.1, "mosaic": 1.0}, "offline": {}}

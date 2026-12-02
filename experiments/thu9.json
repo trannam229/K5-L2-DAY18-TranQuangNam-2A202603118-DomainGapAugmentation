@@ -1,0 +1,1 @@
+{"note": "Từ thu5 đổi phong cách synth bằng histogram matching theo ảnh train thật (nâng cao) để thu hẹp khác biệt màu.", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "iterations": 400, "imgsz": 480, "freeze": 10, "augment": {"fliplr": 0.5}, "offline": {"copies": 1, "apply_to": "synth", "style": "hist"}}

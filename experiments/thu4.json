@@ -1,0 +1,1 @@
+{"note": "Từ thu2 lọc synth: bỏ 249 ảnh có xe buýt to không gán nhãn và 3 ảnh gán nhãn nắp capo, vì ảnh thật có van/xe tải gán car.", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "augment": {}, "offline": {}, "iterations": 400, "imgsz": 480, "freeze": 10}

@@ -1,0 +1,1 @@
+{"note": "Từ thu5 bật mosaic 1.0 (nâng cao): ghép 4 ảnh tạo thêm vật nhỏ và bối cảnh trộn thật với synth.", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "iterations": 400, "imgsz": 480, "freeze": 10, "augment": {"fliplr": 0.5, "mosaic": 1.0}, "offline": {}}

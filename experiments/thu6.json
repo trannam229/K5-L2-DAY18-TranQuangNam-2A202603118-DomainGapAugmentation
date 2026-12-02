@@ -1,0 +1,1 @@
+{"note": "Từ thu5 thêm augmentation đơn giản lúc train: HSV và scale/translate, để model bớt nhạy màu và cỡ vật của synth.", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "iterations": 400, "imgsz": 480, "freeze": 10, "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "scale": 0.5, "translate": 0.1}, "offline": {}}

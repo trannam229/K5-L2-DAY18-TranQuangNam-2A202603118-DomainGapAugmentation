@@ -1,0 +1,16 @@
+{
+  "note": "Bản sao cấu hình thu7 chạy seed 2 để đo dao động AP50 do seed trước khi chọn cấu hình.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {}
+}

@@ -1,0 +1,1 @@
+{"note": "Kết hợp hai thay đổi có ích: synth đã lọc bus (thu4) cộng lật ngang fliplr 0.5 (thu3).", "real": 1, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "iterations": 400, "imgsz": 480, "freeze": 10, "augment": {"fliplr": 0.5}, "offline": {}}

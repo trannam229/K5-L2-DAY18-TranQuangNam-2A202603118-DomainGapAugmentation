@@ -1,0 +1,1 @@
+{"note": "Từ thu5 lặp ảnh thật 3 lần để ảnh thật chiếm 47% thay vì 23% lượt train, kỳ vọng AP50 thật tăng.", "real": 3, "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"}, "iterations": 400, "imgsz": 480, "freeze": 10, "augment": {"fliplr": 0.5}, "offline": {}}

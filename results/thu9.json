@@ -1,0 +1,86 @@
+{
+  "name": "thu9",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu5 đổi phong cách synth bằng histogram matching theo ảnh train thật (nâng cao) để thu hẹp khác biệt màu.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "mps",
+  "train_seconds": 82,
+  "labels": "d3d748c364e1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 7,
+        "fp": 10,
+        "ap50": 33.6,
+        "recall": 21.9,
+        "precision": 41.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 57,
+        "fp": 17,
+        "ap50": 64.5,
+        "recall": 55.3,
+        "precision": 77.0
+      },
+      "all": {
+        "support": 135,
+        "tp": 64,
+        "fp": 27,
+        "ap50": 49.0,
+        "recall": 47.4,
+        "precision": 70.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 95.7,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 95.6,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

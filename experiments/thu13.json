@@ -1,0 +1,21 @@
+{
+  "note": "Từ thu11 tăng synth đã lọc từ 100 lên 190: khi đã có augmentation mạnh, thêm synth sạch có thể giúp thay vì hại như thu1.",
+  "real": 1,
+  "synth": {
+    "count": 190,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "imgsz": 480,
+  "freeze": 10,
+  "iterations": 400,
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {}
+}
