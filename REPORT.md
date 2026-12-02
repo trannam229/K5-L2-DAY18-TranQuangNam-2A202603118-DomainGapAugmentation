@@ -3,7 +3,7 @@
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
 Mã số: 2A202603118
-Link fork GitHub: https://github.com/trannam229/K5-L2L3-Lab-Day18-TranQuangNam-2A202603118-DomainGap-Augmentation
+Link fork GitHub: https://github.com/trannam229/K5-L2-DAY18-TranQuangNam-2A202603118-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): máy cá nhân MacBook chip Apple M4, train bằng GPU Apple qua PyTorch MPS (`device=mps`), ultralytics 8.4.214.
 
 ## 1. Dữ liệu và rà nhãn
